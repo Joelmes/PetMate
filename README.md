@@ -1,12 +1,10 @@
 # PetMate Releases
 
-This repository hosts PetMate DMG release assets only. No source code is stored here.
+This repository hosts PetMate DMG release assets only. 
 
 ## 首次打开 / First Launch
 
-在另一台没有安装 `PetMate Local Dev` 证书的 Mac 上，从 GitHub 下载 DMG 后首次打开，macOS 会加上 quarantine 并提示「无法验证开发者」或「Apple 无法验证此 App 是否包含恶意软件」，默认不能直接双击启动。
-
-任选一种方式打开：
+从 GitHub 下载 DMG 后首次打开，并提示「无法验证开发者」或「Apple 无法验证此 App 是否包含恶意软件」，任选一种方式打开：
 
 1. 右键点击 `PetMate.app` →「打开」→「仍要打开」。
 2. 打开「系统设置 → 隐私与安全性」，在安全性区域点「仍要打开」。
